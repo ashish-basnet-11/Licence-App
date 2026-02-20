@@ -1,0 +1,1302 @@
+[
+  {
+    "id": 1,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य ज्ञान"
+    },
+    "question": {
+      "en": "What is meant by vehicle pollution?",
+      "ne": "सवारी प्रदुषण भन्नाले के बुझिन्छ ?"
+    },
+    "options": {
+      "en": [
+        "Mobil used in engine.",
+        "Fuel kept in vehicle",
+        "Dirt in the vehicle.",
+        "Smoke coming from vehicle"
+      ],
+      "ne": [
+        "इन्जिनमा प्रयोग हुने मोबिल",
+        "सवारीमा प्रयोग हुने इन्धन",
+        "सवारी साधनमा हुने फोहोर",
+        "सवारी साधनबाट निस्कने धुवाँ"
+      ]
+    },
+    "answerIndex": 3
+  },
+  {
+    "id": 2,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य ज्ञान"
+    },
+    "question": {
+      "en": "Which part of the vehicle affects the vehicular pollution?",
+      "ne": "सवारी साधनको कुन भागले प्रदुषणमा असर गर्दछ ?"
+    },
+    "options": {
+      "en": [
+        "Brake",
+        "Gearbox",
+        "Fuel",
+        "The condition of engine"
+      ],
+      "ne": [
+        "ब्रेक",
+        "गियर बक्स",
+        "इन्धन",
+        "इन्जिनको अवस्था"
+      ]
+    },
+    "answerIndex": 3
+  },
+  {
+    "id": 3,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य ज्ञान"
+    },
+    "question": {
+      "en": "Which engine produces least pollution?",
+      "ne": "कुन इन्जिनले सबैभन्दा कम प्रदुषण गर्दछ ?"
+    },
+    "options": {
+      "en": [
+        "Diesel engine.",
+        "Petrol engine.",
+        "Electric engine.",
+        "Coal engine."
+      ],
+      "ne": [
+        "डिजेल इन्जिन",
+        "पेट्रोल इन्जिन",
+        "इलेक्ट्रिक इन्जिन",
+        "कोइला इन्जिन"
+      ]
+    },
+    "answerIndex": 2
+  },
+  {
+    "id": 4,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य ज्ञान"
+    },
+    "question": {
+      "en": "What kind of vehicle is more suitable for making a city pollution free?",
+      "ne": "सहरलाई प्रदुषण रहित बनाउन कस्तो सवारी साधन उपयुक्त हुन्छ ?"
+    },
+    "options": {
+      "en": [
+        "Electric.",
+        "Diesel.",
+        "Petrol.",
+        "Gas."
+      ],
+      "ne": [
+        "विद्युतीय",
+        "डिजेल",
+        "पेट्रोल",
+        "ग्यास"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 5,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य ज्ञान"
+    },
+    "question": {
+      "en": "Where is the pollution level of EV (Electric Vehicle) checked?",
+      "ne": "विद्युतीय सवारी साधनको प्रदुषण जाँच कहाँ गरिन्छ ?"
+    },
+    "options": {
+      "en": [
+        "Department of Transport Management",
+        "Electricity Authority",
+        "Transportation Management Office.",
+        "None of them"
+      ],
+      "ne": [
+        "यातयात व्यवस्था विभाग",
+        "विद्युत प्राधिकरण",
+        "यातायात व्यवस्था कार्यालय",
+        "कतै पनि गरिँदैन"
+      ]
+    },
+    "answerIndex": 3
+  },
+  {
+    "id": 6,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य ज्ञान"
+    },
+    "question": {
+      "en": "In which area should horn not be blown?",
+      "ne": "कुन स्थानमा हर्न बजाउन निषेध गरिएको छ ?"
+    },
+    "options": {
+      "en": [
+        "Main road.",
+        "Area where there is traffic jam.",
+        "Area near school and hospital.",
+        "Area where there is demonstration"
+      ],
+      "ne": [
+        "मूल सडकमा",
+        "ट्राफिक जाम भएको स्थानमा",
+        "अस्पताल र विद्यालय नजिक",
+        "जुलुस निस्केको ठाउँमा"
+      ]
+    },
+    "answerIndex": 2
+  },
+  {
+    "id": 7,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य ज्ञान"
+    },
+    "question": {
+      "en": "Which office does the vehicular pollution test?",
+      "ne": "सवारी साधनको प्रदुषण जाँच कुन कार्यालयले गर्छ ?"
+    },
+    "options": {
+      "en": [
+        "Vehicle Fitness Test Center",
+        "Transportation Management Office.",
+        "Traffic Police Office.",
+        "Both a and b"
+      ],
+      "ne": [
+        "सवारी परीक्षण केन्द्र",
+        "यातायात व्यवस्था कार्यालय",
+        "ट्राफिक प्रहरी कार्यालय",
+        "क र ख दुवै"
+      ]
+    },
+    "answerIndex": 3
+  },
+  {
+    "id": 8,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य ज्ञान"
+    },
+    "question": {
+      "en": "To which kind of vehicle is vehicular pollution test mandatory?",
+      "ne": "तलका मध्ये कुन सवारी साधनको प्रदुषण जाँच गर्न अनिवार्य छ ?"
+    },
+    "options": {
+      "en": [
+        "Private vehicles.",
+        "Large buses.",
+        "Heavy equipment like dozer loaders etc.",
+        "All of them"
+      ],
+      "ne": [
+        "निजी सवारी साधन",
+        "ठूला बसहरु",
+        "डोजर लोडर जस्ता गह्रौं उपकरण",
+        "माथिका सबै"
+      ]
+    },
+    "answerIndex": 3
+  },
+  {
+    "id": 9,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "What happens if one drives the vehicle with no pollution free sticker in",
+      "ne": "What happens if one drives the vehicle with no pollution free sticker in (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Fine",
+        "Confiscation of vehicle.",
+        "Imprisonment.",
+        "Both a and b"
+      ],
+      "ne": [
+        "Fine (नेपाली)",
+        "Confiscation of vehicle. (नेपाली)",
+        "Imprisonment. (नेपाली)",
+        "Both a and b (नेपाली)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 10,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "What kind of vehicle’s pollution is not checked?",
+      "ne": "What kind of vehicle’s pollution is not checked? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Vehicle run by petrol.",
+        "Electric vechile.",
+        "Vehicle run by Diesel.",
+        "None of the above"
+      ],
+      "ne": [
+        "Vehicle run by petrol. (नेपाली)",
+        "Electric vechile. (नेपाली)",
+        "Vehicle run by Diesel. (नेपाली)",
+        "None of the above (नेपाली)"
+      ]
+    },
+    "answerIndex": 1
+  },
+  {
+    "id": 11,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "Which pollution is caused by vehicular smoke?",
+      "ne": "Which pollution is caused by vehicular smoke? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Air pollution",
+        "Soil pollution",
+        "Water pollution",
+        "Sound pollution"
+      ],
+      "ne": [
+        "Air pollution (नेपाली)",
+        "Soil pollution (नेपाली)",
+        "Water pollution (नेपाली)",
+        "Sound pollution (नेपाली)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 12,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "Which fuel causes more pollution?",
+      "ne": "Which fuel causes more pollution? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Electrical.",
+        "Diesel.",
+        "Petrol.",
+        "Gas."
+      ],
+      "ne": [
+        "Electrical. (नेपाली)",
+        "Diesel. (नेपाली)",
+        "Petrol. (नेपाली)",
+        "Gas. (नेपाली)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 13,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "For what kind of vehicle is fitness certificate needed?",
+      "ne": "For what kind of vehicle is fitness certificate needed? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Private vehicle",
+        "Rental vehicle",
+        "Government vehicle",
+        "All of the"
+      ],
+      "ne": [
+        "Private vehicle (नेपाली)",
+        "Rental vehicle (नेपाली)",
+        "Government vehicle (नेपाली)",
+        "All of the (नेपाली)"
+      ]
+    },
+    "answerIndex": 3
+  },
+  {
+    "id": 14,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "What is the color of pollution sticker?",
+      "ne": "What is the color of pollution sticker? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Green.",
+        "Blue.",
+        "Yellow.",
+        "Red"
+      ],
+      "ne": [
+        "Green. (नेपाली)",
+        "Blue. (नेपाली)",
+        "Yellow. (नेपाली)",
+        "Red (नेपाली)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 15,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "What happens if one drives without testing vehicle’s pollution level?",
+      "ne": "What happens if one drives without testing vehicle’s pollution level? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Imprisonment.",
+        "Fine",
+        "Both a and b.",
+        "None of them"
+      ],
+      "ne": [
+        "Imprisonment. (नेपाली)",
+        "Fine (नेपाली)",
+        "Both a and b. (नेपाली)",
+        "None of them (नेपाली)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 16,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "How often is government vehicle’s pollution test done?",
+      "ne": "How often is government vehicle’s pollution test done? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Every 6 months.",
+        "Every year.",
+        "Every Two years.",
+        "Every three"
+      ],
+      "ne": [
+        "Every 6 months. (नेपाली)",
+        "Every year. (नेपाली)",
+        "Every Two years. (नेपाली)",
+        "Every three (नेपाली)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 17,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "How can pollution be decreased?",
+      "ne": "How can pollution be decreased? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Using A/C & heater less",
+        "By keeping the engine in good condition",
+        "By driving vehicle less",
+        "All of the above"
+      ],
+      "ne": [
+        "Using A/C & heater less (नेपाली)",
+        "By keeping the engine in good condition (नेपाली)",
+        "By driving vehicle less (नेपाली)",
+        "All of the above (नेपाली)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 18,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "Where is vehicular pollution law/regulation implemented ?",
+      "ne": "Where is vehicular pollution law/regulation implemented ? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "In Kathmandu Valley.",
+        "In Birgunj market.",
+        "In Biratnagar Meptropolitan",
+        "All over Nepal"
+      ],
+      "ne": [
+        "In Kathmandu Valley. (नेपाली)",
+        "In Birgunj market. (नेपाली)",
+        "In Biratnagar Meptropolitan (नेपाली)",
+        "All over Nepal (नेपाली)"
+      ]
+    },
+    "answerIndex": 3
+  },
+  {
+    "id": 19,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "What is meant by vehicle pollution?",
+      "ne": "What is meant by vehicle pollution? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Mobil used in engine.",
+        "Fuel kept in vehicle",
+        "Dirt in the vehicle.",
+        "Smoke coming from vehicle"
+      ],
+      "ne": [
+        "Mobil used in engine. (नेपाली)",
+        "Fuel kept in vehicle (नेपाली)",
+        "Dirt in the vehicle. (नेपाली)",
+        "Smoke coming from vehicle (नेपाली)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 20,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "Which part of the vehicle affects the vehicular pollution?",
+      "ne": "Which part of the vehicle affects the vehicular pollution? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Brake",
+        "Gearbox",
+        "Fuel",
+        "The condition of engine"
+      ],
+      "ne": [
+        "Brake (नेपाली)",
+        "Gearbox (नेपाली)",
+        "Fuel (नेपाली)",
+        "The condition of engine (नेपाली)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 21,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "Which engine produces least pollution?",
+      "ne": "Which engine produces least pollution? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Diesel engine.",
+        "Petrol engine.",
+        "Electric engine.",
+        "Coal engine."
+      ],
+      "ne": [
+        "Diesel engine. (नेपाली)",
+        "Petrol engine. (नेपाली)",
+        "Electric engine. (नेपाली)",
+        "Coal engine. (नेपाली)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 22,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "What kind of vechile is more suitable for making a city pollution free?",
+      "ne": "What kind of vechile is more suitable for making a city pollution free? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Electric.",
+        "Diesel.",
+        "Petrol.",
+        "Gas."
+      ],
+      "ne": [
+        "Electric. (नेपाली)",
+        "Diesel. (नेपाली)",
+        "Petrol. (नेपाली)",
+        "Gas. (नेपाली)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 23,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "Where is the pollution level of EV (Electric Vehicle) checked?",
+      "ne": "Where is the pollution level of EV (Electric Vehicle) checked? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Department of Transport Management",
+        "Electricity Authority",
+        "Transportation Management Office.",
+        "None of them"
+      ],
+      "ne": [
+        "Department of Transport Management (नेपाली)",
+        "Electricity Authority (नेपाली)",
+        "Transportation Management Office. (नेपाली)",
+        "None of them (नेपाली)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 24,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "In which area should horn not be blown?",
+      "ne": "In which area should horn not be blown? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Main road.",
+        "Area where there is traffic jam.",
+        "Area near school and hospital.",
+        "Area where there is demonstration"
+      ],
+      "ne": [
+        "Main road. (नेपाली)",
+        "Area where there is traffic jam. (नेपाली)",
+        "Area near school and hospital. (नेपाली)",
+        "Area where there is demonstration (नेपाली)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 25,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "Which office does the vechiluar pollution test?",
+      "ne": "Which office does the vechiluar pollution test? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Vehicle Fitness Test Center",
+        "Transportation Management Office.",
+        "Traffic Police Office.",
+        "Both a and b"
+      ],
+      "ne": [
+        "Vehicle Fitness Test Center (नेपाली)",
+        "Transportation Management Office. (नेपाली)",
+        "Traffic Police Office. (नेपाली)",
+        "Both a and b (नेपाली)"
+      ]
+    },
+    "answerIndex": 3
+  },
+  {
+    "id": 26,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "Among the vehicles mentioned below, to which kind of vehicle is vehicular",
+      "ne": "Among the vehicles mentioned below, to which kind of vehicle is vehicular (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Private vehicles.",
+        "Large buses.",
+        "Heavy equipment like dozer loaders etc.",
+        "All of them"
+      ],
+      "ne": [
+        "Private vehicles. (नेपाली)",
+        "Large buses. (नेपाली)",
+        "Heavy equipment like dozer loaders etc. (नेपाली)",
+        "All of them (नेपाली)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 27,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "What happens if one drives the vehicle with no pollution free sticker in",
+      "ne": "What happens if one drives the vehicle with no pollution free sticker in (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Fine",
+        "Confiscation of vehicle.",
+        "Imprisonment.",
+        "Both a and b"
+      ],
+      "ne": [
+        "Fine (नेपाली)",
+        "Confiscation of vehicle. (नेपाली)",
+        "Imprisonment. (नेपाली)",
+        "Both a and b (नेपाली)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 28,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "What kind of vehicle’s pollution is not checked?",
+      "ne": "What kind of vehicle’s pollution is not checked? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Vehicle run by petrol.",
+        "Electric vechile.",
+        "Vehicle run by Diesel.",
+        "None of the above"
+      ],
+      "ne": [
+        "Vehicle run by petrol. (नेपाली)",
+        "Electric vechile. (नेपाली)",
+        "Vehicle run by Diesel. (नेपाली)",
+        "None of the above (नेपाली)"
+      ]
+    },
+    "answerIndex": 1
+  },
+  {
+    "id": 29,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "Which pollution is caused by vehicular smoke?",
+      "ne": "Which pollution is caused by vehicular smoke? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Air pollution",
+        "Soil pollution",
+        "Water pollution",
+        "Sound pollution"
+      ],
+      "ne": [
+        "Air pollution (नेपाली)",
+        "Soil pollution (नेपाली)",
+        "Water pollution (नेपाली)",
+        "Sound pollution (नेपाली)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 30,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "Which fuel causes more pollution?",
+      "ne": "Which fuel causes more pollution? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Electrical.",
+        "Diesel.",
+        "Petrol.",
+        "Gas."
+      ],
+      "ne": [
+        "Electrical. (नेपाली)",
+        "Diesel. (नेपाली)",
+        "Petrol. (नेपाली)",
+        "Gas. (नेपाली)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 31,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "For what kind of vehicle is fitness certificate needed?",
+      "ne": "For what kind of vehicle is fitness certificate needed? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Private vehicle",
+        "Rental vehicle",
+        "Government vehicle",
+        "All of the"
+      ],
+      "ne": [
+        "Private vehicle (नेपाली)",
+        "Rental vehicle (नेपाली)",
+        "Government vehicle (नेपाली)",
+        "All of the (नेपाली)"
+      ]
+    },
+    "answerIndex": 3
+  },
+  {
+    "id": 32,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "What is the color of pollution sticker?",
+      "ne": "What is the color of pollution sticker? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Green.",
+        "Blue.",
+        "Yellow.",
+        "Red"
+      ],
+      "ne": [
+        "Green. (नेपाली)",
+        "Blue. (नेपाली)",
+        "Yellow. (नेपाली)",
+        "Red (नेपाली)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 33,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "What happens if one drives without testing vehicle’s pollution level?",
+      "ne": "What happens if one drives without testing vehicle’s pollution level? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Imprisonment.",
+        "Fine",
+        "Both a and b.",
+        "None of them"
+      ],
+      "ne": [
+        "Imprisonment. (नेपाली)",
+        "Fine (नेपाली)",
+        "Both a and b. (नेपाली)",
+        "None of them (नेपाली)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 34,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "How often is government vehicle’s pollution test done?",
+      "ne": "How often is government vehicle’s pollution test done? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Every 6 months.",
+        "Every year.",
+        "Every Two years.",
+        "Every three"
+      ],
+      "ne": [
+        "Every 6 months. (नेपाली)",
+        "Every year. (नेपाली)",
+        "Every Two years. (नेपाली)",
+        "Every three (नेपाली)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 35,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "How can pollution be decreased?",
+      "ne": "How can pollution be decreased? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Using A/C & heater less",
+        "By keeping the engine in good condition",
+        "By driving vehicle less",
+        "All of the above"
+      ],
+      "ne": [
+        "Using A/C & heater less (नेपाली)",
+        "By keeping the engine in good condition (नेपाली)",
+        "By driving vehicle less (नेपाली)",
+        "All of the above (नेपाली)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 36,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "Where is vehicular pollution law/regulation implemented ?",
+      "ne": "Where is vehicular pollution law/regulation implemented ? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "In Kathmandu Valley.",
+        "In Birgunj market.",
+        "In Biratnagar Meptropolitan",
+        "All over Nepal"
+      ],
+      "ne": [
+        "In Kathmandu Valley. (नेपाली)",
+        "In Birgunj market. (नेपाली)",
+        "In Biratnagar Meptropolitan (नेपाली)",
+        "All over Nepal (नेपाली)"
+      ]
+    },
+    "answerIndex": 3
+  },
+  {
+    "id": 37,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "What is meant by vehicle pollution?",
+      "ne": "What is meant by vehicle pollution? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Mobil used in engine.",
+        "Fuel kept in vehicle",
+        "Dirt in the vehicle.",
+        "Smoke coming from vehicle"
+      ],
+      "ne": [
+        "Mobil used in engine. (नेपाली)",
+        "Fuel kept in vehicle (नेपाली)",
+        "Dirt in the vehicle. (नेपाली)",
+        "Smoke coming from vehicle (नेपाली)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 38,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "Which part of the vehicle affects the vehicular pollution?",
+      "ne": "Which part of the vehicle affects the vehicular pollution? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Brake",
+        "Gearbox",
+        "Fuel",
+        "The condition of engine"
+      ],
+      "ne": [
+        "Brake (नेपाली)",
+        "Gearbox (नेपाली)",
+        "Fuel (नेपाली)",
+        "The condition of engine (नेपाली)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 39,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "Which engine produces least pollution?",
+      "ne": "Which engine produces least pollution? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Diesel engine.",
+        "Petrol engine.",
+        "Electric engine.",
+        "Coal engine."
+      ],
+      "ne": [
+        "Diesel engine. (नेपाली)",
+        "Petrol engine. (नेपाली)",
+        "Electric engine. (नेपाली)",
+        "Coal engine. (नेपाली)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 40,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "What kind of vechile is more suitable for making a city pollution free?",
+      "ne": "What kind of vechile is more suitable for making a city pollution free? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Electric.",
+        "Diesel.",
+        "Petrol.",
+        "Gas."
+      ],
+      "ne": [
+        "Electric. (नेपाली)",
+        "Diesel. (नेपाली)",
+        "Petrol. (नेपाली)",
+        "Gas. (नेपाली)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 41,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "Where is the pollution level of EV (Electric Vehicle) checked?",
+      "ne": "Where is the pollution level of EV (Electric Vehicle) checked? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Department of Transport Management",
+        "Electricity Authority",
+        "Transportation Management Office.",
+        "None of them"
+      ],
+      "ne": [
+        "Department of Transport Management (नेपाली)",
+        "Electricity Authority (नेपाली)",
+        "Transportation Management Office. (नेपाली)",
+        "None of them (नेपाली)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 42,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "In which area should horn not be blown?",
+      "ne": "In which area should horn not be blown? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Main road.",
+        "Area where there is traffic jam.",
+        "Area near school and hospital.",
+        "Area where there is demonstration"
+      ],
+      "ne": [
+        "Main road. (नेपाली)",
+        "Area where there is traffic jam. (नेपाली)",
+        "Area near school and hospital. (नेपाली)",
+        "Area where there is demonstration (नेपाली)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 43,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "Which office does the vechiluar pollution test?",
+      "ne": "Which office does the vechiluar pollution test? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Vehicle Fitness Test Center",
+        "Transportation Management Office.",
+        "Traffic Police Office.",
+        "Both a and b"
+      ],
+      "ne": [
+        "Vehicle Fitness Test Center (नेपाली)",
+        "Transportation Management Office. (नेपाली)",
+        "Traffic Police Office. (नेपाली)",
+        "Both a and b (नेपाली)"
+      ]
+    },
+    "answerIndex": 3
+  },
+  {
+    "id": 44,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "Among the vehicles mentioned below, to which kind of vehicle is vehicular",
+      "ne": "Among the vehicles mentioned below, to which kind of vehicle is vehicular (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Private vehicles.",
+        "Large buses.",
+        "Heavy equipment like dozer loaders etc.",
+        "All of them"
+      ],
+      "ne": [
+        "Private vehicles. (नेपाली)",
+        "Large buses. (नेपाली)",
+        "Heavy equipment like dozer loaders etc. (नेपाली)",
+        "All of them (नेपाली)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 45,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "What happens if one drives the vehicle with no pollution free sticker in",
+      "ne": "What happens if one drives the vehicle with no pollution free sticker in (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Fine",
+        "Confiscation of vehicle.",
+        "Imprisonment.",
+        "Both a and b"
+      ],
+      "ne": [
+        "Fine (नेपाली)",
+        "Confiscation of vehicle. (नेपाली)",
+        "Imprisonment. (नेपाली)",
+        "Both a and b (नेपाली)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 46,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "What kind of vehicle’s pollution is not checked?",
+      "ne": "What kind of vehicle’s pollution is not checked? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Vehicle run by petrol.",
+        "Electric vechile.",
+        "Vehicle run by Diesel.",
+        "None of the above"
+      ],
+      "ne": [
+        "Vehicle run by petrol. (नेपाली)",
+        "Electric vechile. (नेपाली)",
+        "Vehicle run by Diesel. (नेपाली)",
+        "None of the above (नेपाली)"
+      ]
+    },
+    "answerIndex": 1
+  },
+  {
+    "id": 47,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "Which pollution is caused by vehicular smoke?",
+      "ne": "Which pollution is caused by vehicular smoke? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Air pollution",
+        "Soil pollution",
+        "Water pollution",
+        "Sound pollution"
+      ],
+      "ne": [
+        "Air pollution (नेपाली)",
+        "Soil pollution (नेपाली)",
+        "Water pollution (नेपाली)",
+        "Sound pollution (नेपाली)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 48,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "Which fuel causes more pollution?",
+      "ne": "Which fuel causes more pollution? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Electrical.",
+        "Diesel.",
+        "Petrol.",
+        "Gas."
+      ],
+      "ne": [
+        "Electrical. (नेपाली)",
+        "Diesel. (नेपाली)",
+        "Petrol. (नेपाली)",
+        "Gas. (नेपाली)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 49,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "For what kind of vehicle is fitness certificate needed?",
+      "ne": "For what kind of vehicle is fitness certificate needed? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Private vehicle",
+        "Rental vehicle",
+        "Government vehicle",
+        "All of the"
+      ],
+      "ne": [
+        "Private vehicle (नेपाली)",
+        "Rental vehicle (नेपाली)",
+        "Government vehicle (नेपाली)",
+        "All of the (नेपाली)"
+      ]
+    },
+    "answerIndex": 3
+  },
+  {
+    "id": 50,
+    "category": {
+      "en": "General",
+      "ne": "सामान्य"
+    },
+    "question": {
+      "en": "What is the color of pollution sticker?",
+      "ne": "What is the color of pollution sticker? (नेपाली)"
+    },
+    "options": {
+      "en": [
+        "Green.",
+        "Blue.",
+        "Yellow.",
+        "Red"
+      ],
+      "ne": [
+        "Green. (नेपाली)",
+        "Blue. (नेपाली)",
+        "Yellow. (नेपाली)",
+        "Red (नेपाली)"
+      ]
+    },
+    "answerIndex": 0
+  }
+]
